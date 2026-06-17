@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organize+</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+   <aside class="sidebar">
+
+    <div>
+
+        <div class="logo-area">
+
+            <div class="logo">
+                Organize+
+            </div>
+
+            <button id="toggleSidebar" class="menu-icon">
+                ☰
+            </button>
+
+        </div>
+
+        <nav>
+
+            <a href="file:///C:/Users/teste/OneDrive/Desktop/site%20original/inicio/inicio.html">
+                <span class="icon">🏠</span>
+                <span class="text">Início</span>
+            </a>
+
+            <a href="file:///C:/Users/teste/OneDrive/Desktop/site%20original/calendario/calendario.html">
+                <span class="icon">📅</span>
+                <span class="text">Calendário</span>
+            </a>
+
+            <a href="file:///C:/Users/teste/OneDrive/Desktop/site%20original/minhas_original/tarefas.html">
+                <span class="icon">📋</span>
+                <span class="text">Minhas tarefas</span>
+            </a>
+
+        </nav>
+
+    </div>
+
+    <a href="#" class="help-box active">
+        ❓ Precisando de ajuda?
+    </a>
+
+</aside>
+
+    <!-- CONTEÚDO -->
+    <main class="content">
+
+    <div class="top-icons">
+
+        <i id="themeToggle" class="fa-regular fa-sun"></i>
+
+        <div class="notification" id="notificationBtn">
+            <i class="fa-regular fa-bell"></i>
+            <span>3</span>
+        </div>
+
+        <div class="profile-container" id="profileBtn">
+            <i class="fa-regular fa-user"></i>
+            <i class="fa-solid fa-angle-down"></i>
+        </div>
+
+    </div>
+
+    <div class="chat-area">
+
+            <div class="question-icon">
+                ?
+            </div>
+
+            <h1 id="mensagem">
+                Olá! Como posso ajudar você?
+            </h1>
+
+            <div id="chat"></div>
+
+            <div class="message-box">
+
+                <input
+                    type="text"
+                    id="pergunta"
+                    placeholder="Enviar mensagem para...">
+
+                <button onclick="enviarPergunta()">
+                    <i class="fa-solid fa-arrow-up"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+<div id="notificationPanel" class="notification-panel">
+
+    <button id="closeNotifications" class="close-notification">
+        <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <div class="notification-item">
+        <span class="icone-notificacao">
+            <i class="fa-regular fa-clock"></i>
+        </span>
+        <div>
+            <strong>Prova de Matemática</strong>
+            <p>Amanhã às 08:00</p>
+        </div>
+    </div>
+
+    <div class="notification-item">
+        <span class="icone-notificacao">
+            <i class="fa-regular fa-calendar"></i>
+        </span>
+        <div>
+            <strong>Trabalho de História</strong>
+            <p>Daqui a 3 dias</p>
+        </div>
+    </div>
+
+    <div class="notification-item">
+        <span class="icone-notificacao">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+        </span>
+        <div>
+            <strong>Atividade de Física</strong>
+            <p>Atrasada</p>
+        </div>
+    </div>
+
+</div>
+
+    <div id="profileMenu" class="profile-menu">
+
+        <div class="profile-header">
+
+            <div class="profile-avatar">
+                <i class="fa-regular fa-user"></i>
+            </div>
+
+            <div class="profile-info">
+                <strong id="menuName">Iasmym Sousa</strong>
+                <small id="menuEmail">iasmymsousa@gmail.com</small>
+            </div>
+
+            <button class="close-profile" id="closeProfile">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+        <a href="#" class="profile-item" id="openProfileModal">
+            <i class="fa-regular fa-user"></i>
+            Perfil
+        </a>
+
+    </div>
+
+<!-- MODAL PERFIL -->
+
+<div id="profileModal" class="profile-modal">
+
+    <div class="profile-modal-content">
+
+        <button id="closeProfileModal" class="close-profile-modal">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h2>Editar Perfil</h2>
+
+        <div class="profile-form">
+
+            <label>Nome</label>
+            <input
+                type="text"
+                id="profileName"
+                value="Iasmym Sousa">
+
+            <label>Email</label>
+            <input
+                type="email"
+                id="profileEmail"
+                value="iasmymsousa@gmail.com">
+
+            <button id="saveProfile" class="save-profile-btn">
+                Salvar Alterações
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

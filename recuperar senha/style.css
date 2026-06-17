@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    width: 900px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Lado esquerdo */
+
+.left{
+    width: 40%;
+    text-align: center;
+}
+
+.left h1{
+    font-size: 45px;
+    color: #000;
+}
+
+.left span{
+    color: #3e7d83;
+}
+
+/* Lado direito */
+
+.right{
+    width: 380px;
+    background: #d9d9d9;
+    padding: 40px;
+    text-align: center;
+}
+
+.right h2{
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #000;
+}
+
+/* Campo de senha */
+
+.input-box{
+    width: 100%;
+    height: 70px;
+    background: #f5f5f5;
+    border: 2px solid #d0d0d0;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.input-box input{
+    flex: 1;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding-left: 20px;
+    font-size: 15px;
+    
+    text-transform: none;
+}
+
+
+
+/* Imagem do olho */
+
+.icone-olho{
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    margin-right: 15px;
+}
+
+/* Fundo verde do check */
+
+.check{
+    width: 70px;
+    height: 70px;
+    background-color: #5d8d93;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Imagem do check */
+
+.icone-check{
+    width: 35px;
+    height: 35px;
+}
+
+/* Botão salvar */
+
+.login{
+    width: 100%;
+    height: 45px;
+    background-color: #2d5f66;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.login:hover{
+    background-color: #244d52;
+}
+
+/* Link */
+
+.right a{
+    display: block;
+    margin-top: 20px;
+    color: #2d5f66;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.right a:hover{
+    text-decoration: underline;
+}

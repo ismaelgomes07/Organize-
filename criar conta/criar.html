@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar Conta - Organize+</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="welcome">
+            <h1>
+                Bem Vindo ao <br>
+                <span>Organize+</span>
+            </h1>
+        </div>
+
+        <div class="form-box">
+
+            <h2>CRIAR CONTA</h2>
+
+            <!-- Nome -->
+            <div class="campo">
+                <div class="input-box">
+
+                    <input type="text" id="nome" placeholder="NOME COMPLETO">
+
+                    <div class="icone">
+                        <img src="chevron_down-136466e75f0b68fd34fc28d04c65f89911bd7a4b497df3b12e95af90086d0af3.png"
+                            alt="certo"
+                            width="50"
+                            height="50">
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Email -->
+            <div class="campo">
+                <div class="input-box">
+
+                    <input type="email" id="email" placeholder="E-MAIL">
+
+                    <div class="icone">
+                        <img src="chevron_down-136466e75f0b68fd34fc28d04c65f89911bd7a4b497df3b12e95af90086d0af3.png"
+                            alt="certo"
+                            width="50"
+                            height="50">
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Senha -->
+            <div class="campo">
+                <div class="input-box">
+
+                    <input type="password" id="senha" placeholder="SENHA">
+
+                    <!-- Olho -->
+                    <img id="olhoSenha"
+                        class="olho"
+                        src="olho (1).png"
+                        alt="Mostrar senha"
+                        width="25"
+                        height="25"
+                        onclick="mostrarSenha()">
+
+                    <!-- Certinho -->
+                    <div class="icone">
+                        <img src="chevron_down-136466e75f0b68fd34fc28d04c65f89911bd7a4b497df3b12e95af90086d0af3.png"
+                            alt="certo"
+                            width="50"
+                            height="50">
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Confirmar senha -->
+            <div class="campo">
+                <div class="input-box">
+
+                    <input type="password"
+                        id="verificar_senha"
+                        placeholder="CONFIRMAR SENHA">
+
+                    <!-- Olho -->
+                    <img id="olhoConfirmar"
+                        class="olho"
+                        src="olho (1).png"
+                        alt="Mostrar senha"
+                        width="25"
+                        height="25"
+                        onclick="mostrarConfirmarSenha()">
+
+                    <!-- Certinho -->
+                    <div class="icone">
+                        <img src="chevron_down-136466e75f0b68fd34fc28d04c65f89911bd7a4b497df3b12e95af90086d0af3.png"
+                            alt="certo"
+                            width="50"
+                            height="50">
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Botão -->
+            <button onclick="verificar()">
+                CRIAR
+            </button>
+
+            <!-- Voltar -->
+            <a href="file:///C:/Users/teste/OneDrive/Desktop/site%20original/index.html"
+                class="voltar">
+                Voltar ao início
+            </a>
+
+            <!-- Mensagens -->
+            <p id="mensagem"></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

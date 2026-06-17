@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Organize+</title>
+
+    <link rel="stylesheet" href="stylec.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <aside class="sidebar" id="sidebar">
+
+           <div class="logo-area">
+
+    <div class="logo">
+        Organize+
+    </div>
+
+    <button id="toggleMenu" class="menu-icon">
+        ☰
+    </button>
+
+</div>
+
+<nav>
+    <a href="file:///C:/Users/teste/OneDrive/Desktop/site%20original/inicio/inicio.html">
+    <span class="icon">🏠</span>
+    <span class="text">Início</span>
+</a>
+
+<a href="calendario.html" class="active">
+    <span class="icon">📅</span>
+    <span class="text">Calendário</span>
+</a>
+
+    <a href="file:///C:/Users/teste/OneDrive/Desktop/site%20original/minhas_original/tarefas.html">
+        <span class="icon">📋</span>
+        <span class="text">Minhas tarefas</span>
+    </a>
+</nav>
+<a href="file:///C:/Users/teste/OneDrive/Desktop/site%20original/chat%20original/chat.html" class="help">
+    <span class="icon">❓</span>
+    <span>Precisando de<br>ajuda?</span>
+</a>
+        </aside>
+
+        <main class="content">
+
+            <div class="topbar">
+
+                <div></div>
+
+                <div class="top-icons">
+
+                    <!-- Sol -->
+                    <i id="themeToggle" class="fa-regular fa-sun"></i>
+
+                    <!-- Sino -->
+                    <div class="notificacao" id="notificationBtn">
+                        <i class="fa-regular fa-bell"></i>
+                        <span>3</span>
+                    </div>
+
+                    <!-- Perfil -->
+                    <div class="profile-container">
+
+                        <div id="profileBtn" class="profile-btn">
+                            <i class="fa-regular fa-user"></i>
+                            <i class="fa-solid fa-angle-down"></i>
+                        </div>
+
+                        <div id="profileMenu" class="profile-menu">
+
+                            <div class="profile-header">
+
+                                <div class="profile-avatar">
+                                    <i class="fa-regular fa-user"></i>
+                                </div>
+
+                                <div class="profile-info">
+                                    <strong id="menuName">Iasmym Sousa</strong>
+                                    <small id="menuEmail">iasmymsousa@gmail.com</small>
+                                </div>
+
+                                <button class="close-profile" id="closeProfile">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                            </div>
+
+                            <a href="#" class="profile-item" id="openProfileModal">
+                                <i class="fa-regular fa-user"></i>
+                                Perfil
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="calendar-header">
+
+                <button id="prevMonth">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+
+                <h1 id="monthYear">
+                    Julho de 2026
+                </h1>
+
+                <button id="nextMonth">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+            </div>
+
+            <div class="weekdays">
+
+                <div>Dom.</div>
+                <div>Seg.</div>
+                <div>Ter.</div>
+                <div>Qua.</div>
+                <div>Qui.</div>
+                <div>Sex.</div>
+                <div>Sáb.</div>
+
+            </div>
+
+            <div id="calendar"></div>
+
+        </main>
+
+    </div>
+    <div class="modal" id="taskModal">
+
+        <div class="modal-content">
+
+            <span class="close">
+                &times;
+            </span>
+
+            <button id="colorPickerBtn" class="color-picker-btn">
+                🎨
+            </button>
+
+            <div id="colorWheelModal" class="color-wheel-modal">
+
+                <div class="color-wheel-box">
+
+                    <div id="colorWheel"></div>
+
+                    <button id="closeColorWheel">
+                        OK
+                    </button>
+
+                </div>
+
+            </div>
+
+            <label>
+                Título:
+            </label>
+
+            <input type="text" id="taskTitle" placeholder="Digite o título">
+
+            <label>
+                Descrição:
+            </label>
+
+            <textarea id="taskDescription" placeholder="Digite uma descrição">
+            </textarea>
+
+            <input type="date" id="taskDate">
+
+            <label class="remember">
+
+                <input type="checkbox" id="taskReminder">
+
+                Lembrar-me
+
+            </label>
+
+            <div class="buttons">
+
+                <button id="cancelBtn">
+                    Cancelar
+                </button>
+
+                <button id="saveBtn">
+                    Confirmar
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- NOTIFICAÇÕES -->
+
+    <div id="notificationPanel" class="notification-panel">
+
+        <div class="notification-header">
+
+            <h2>Notificações</h2>
+
+            <button id="closeNotifications">
+                ✕
+            </button>
+
+        </div>
+
+        <div class="notification-card">
+
+            <div class="notification-icon red">
+                !
+            </div>
+
+            <div class="notification-content">
+
+                <h4>
+                    Entrega do trabalho de gestão de startups é hoje
+                </h4>
+
+            </div>
+
+            <span class="notification-time">
+                há 10 min
+            </span>
+
+        </div>
+
+        <div class="notification-card">
+
+            <div class="notification-icon green">
+                🕒
+            </div>
+
+            <div class="notification-content">
+
+                <h4>
+                    Prova de matemática é amanhã
+                </h4>
+
+            </div>
+
+            <span class="notification-time">
+                há 1 hora
+            </span>
+
+        </div>
+
+        <div class="notification-card">
+
+            <div class="notification-icon blue">
+                📅
+            </div>
+
+            <div class="notification-content">
+
+                <h4>
+                    Entrega do relatório do curso é em 3 dias
+                </h4>
+
+            </div>
+
+            <span class="notification-time">
+                há 1 dia
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- PERFIL -->
+
+    <!-- CARD PERFIL -->
+
+    <!-- MODAL PERFIL -->
+
+    <div id="profileModal" class="profile-modal">
+
+        <div class="profile-modal-content">
+
+            <button id="closeProfileModal" class="close-profile-modal">
+                ✕
+            </button>
+
+
+            <div class="profile-photo">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <label>Nome</label>
+
+            <input type="text" value="Iasmym Sousa">
+
+            <label>Email</label>
+
+            <input type="email" value="iasmymsousa@gmail.com">
+
+        </div>
+
+    </div>
+    <div id="dayTasksModal" class="profile-modal">
+
+        <div class="profile-modal-content">
+
+            <button id="closeDayTasks" class="close-profile-modal">
+                ✕
+            </button>
+
+            <h2>Tarefas do Dia</h2>
+
+            <div id="tasksList"></div>
+
+            <button id="addTaskBtn">
+                +
+            </button>
+
+        </div>
+
+    </div>
+    <div id="taskDetailsModal" class="profile-modal">
+
+        <div class="profile-modal-content">
+
+            <button id="closeTaskDetails" class="close-profile-modal">
+                ✕
+            </button>
+
+            <h2 id="detailTitle"></h2>
+
+            <p id="detailDescription"></p>
+
+            <button id="deleteTaskBtn">
+                🗑️
+            </button>
+
+        </div>
+
+    </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@jaames/iro@5"></script>
+    <script src="scriptc.js"></script>
+
+</body>
+
+</html>

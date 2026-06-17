@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar Senha</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="left">
+            <h1>
+                Bem Vindo ao <br>
+                <span>Organize+</span>
+            </h1>
+        </div>
+
+        <div class="right">
+
+            <h2>
+                RECUPERAR <br>
+                SENHA
+            </h2>
+
+
+            <div class="input-box">
+
+                <input type="password" id="senha1" placeholder="NOVA SENHA">
+
+                <img src="olho_fechado.png" alt="Mostrar senha" class="icone-olho"
+                    onclick="mostrarSenha('senha1', this)">
+
+                <div class="check">
+                    <img src="check.png" alt="Confirmar" class="icone-check">
+                </div>
+
+            </div>
+
+            <div class="input-box">
+
+                <input type="password" id="senha2" placeholder="CONFIRMAR SENHA">
+
+                <img src="olho_fechado.png" alt="Mostrar senha" class="icone-olho"
+                    onclick="mostrarSenha('senha2', this)">
+
+                <div class="check">
+                    <img src="check.png" alt="Confirmar" class="icone-check">
+                </div>
+
+            </div>
+
+            <p id="mensagem"></p>
+
+            <button onclick="verificar()" class="login">
+                SALVAR
+            </button>
+
+            <a href="file:///C:/Users/teste/OneDrive/Desktop/site%20original/pagina%20inicial/index.html">
+                Voltar ao início
+            </a>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

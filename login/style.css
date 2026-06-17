@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f2f2f2;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+/* LADO ESQUERDO */
+
+.boas-vindas {
+    width: 40%;
+    text-align: center;
+}
+
+.boas-vindas h1 {
+    font-size: 45px;
+    line-height: 1.2;
+    color: #000;
+}
+
+.boas-vindas span {
+    color: #256C73;
+}
+
+/* FORMULÁRIO */
+
+.login {
+    width: 470px;
+    background: #d2d6d8;
+    padding: 50px;
+}
+
+.login h2 {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: block;
+    color: #555;
+    margin-bottom: 5px;
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+.input-box {
+    display: flex;
+}
+
+.input-box input {
+    width: 100%;
+    height: 52px;
+    border: none;
+    outline: none;
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 12px 0 0 12px;
+    background: #f4f4f4;
+}
+
+.icone {
+    width: 55px;
+    height: 52px;
+    background: #4D8791;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    border-radius: 0 12px 12px 0;
+}
+
+.senha-box {
+    position: relative;
+}
+
+.olho {
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    right: 75px;
+    top: 14px;
+    cursor: pointer;
+}
+
+button {
+    width: 100%;
+    height: 55px;
+    margin-top: 20px;
+    border: none;
+    background: #2E666A;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+
+.links a {
+    color: #0d8197;
+    font-size: 16px;
+    font-style: italic;
+}

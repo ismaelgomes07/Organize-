@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minhas Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- MENU LATERAL -->
+        <aside class="sidebar">
+
+            <div class="logo-area">
+
+                    <div class="logo">
+                        Organize+
+                    </div>
+
+                <button id="toggleSidebar" class="menu-icon">☰</button>
+
+            </div>
+
+            <nav>
+
+                <a href="file:///C:/Users/teste/OneDrive/Desktop/site%20original/inicio/inicio.html">
+                    <span class="icon">🏠</span>
+                    <span class="text">Início</span>
+                </a>
+
+                <a href="file:///C:/Users/teste/OneDrive/Desktop/site%20original/calendario/calendario.html">
+                    <span class="icon">📅</span>
+                    <span class="text">Calendário</span>
+                </a>
+
+                <a href="#" class="active">
+                    <span class="icon">📋</span>
+                    <span class="text">Minhas tarefas</span>
+                </a>
+
+            </nav>
+
+           <a href="file:///C:/Users/teste/OneDrive/Desktop/site%20original/chat%20original/chat.html"
+                class="help-box">
+                ❓ Precisando de ajuda?
+            </a>
+
+        </aside>
+
+        <!-- CONTEÚDO -->
+        <main>
+
+            <header>
+
+                <div>
+                    <h1>Minhas tarefas</h1>
+                    <p>Acompanhe e organize suas atividades</p>
+                </div>
+
+                <div class="top-icons">
+
+                    <i id="themeToggle" class="fa-regular fa-sun"></i>
+
+                    <div class="notificacao" id="notificationBtn">
+                        <i class="fa-regular fa-bell"></i>
+                        <span>3</span>
+                    </div>
+
+                    <div class="profile-container">
+
+                        <div id="profileBtn" class="profile-btn">
+                            <i class="fa-regular fa-user"></i>
+                            <i class="fa-solid fa-angle-down"></i>
+                        </div>
+
+                        <div id="profileMenu" class="profile-menu">
+
+                            <div class="profile-header">
+
+                                <div class="profile-avatar">
+                                    <i class="fa-regular fa-user"></i>
+                                </div>
+
+                                <div class="profile-info">
+                                    <strong id="menuName">Iasmym Sousa</strong>
+                                    <small id="menuEmail">iasmymsousa@gmail.com</small>
+                                </div>
+
+                                <button class="close-profile" id="closeProfile">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                            </div>
+
+                            <a href="#" class="profile-item" id="openProfileModal">
+                                <i class="fa-regular fa-user"></i>
+                                Perfil
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                <div id="notificationPanel" class="notification-panel">
+                    <button id="closeNotifications" class="close-notification">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+
+                    <div class="notification-item">
+                        <span class="icone-notificacao">
+                            <i class="fa-regular fa-clock"></i>
+                        </span>
+                        <div>
+                            <strong>Prova de Matemática</strong>
+                            <p>Amanhã às 08:00</p>
+                        </div>
+                    </div>
+
+                    <div class="notification-item">
+                        <span class="icone-notificacao">
+                            <i class="fa-regular fa-calendar"></i>
+                        </span>
+                        <div>
+                            <strong>Trabalho de História</strong>
+                            <p>Daqui a 3 dias</p>
+                        </div>
+                    </div>
+
+                    <div class="notification-item">
+                        <span class="icone-notificacao">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </span>
+                        <div>
+                            <strong>Atividade de Física</strong>
+                            <p>Atrasada</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </header>
+
+            <section class="cards">
+
+                <!-- ATRASADAS -->
+                <div class="card">
+
+                    <div class="titulo vermelho">
+                        <i class="fa-solid fa-circle-xmark"></i>
+                        <h2>Tarefas atrasadas</h2>
+                    </div>
+
+                    <div class="tarefa atrasada">
+                        <input type="checkbox" class="check-tarefa">
+
+                        <div class="texto-tarefa">
+                            <h3>Entregar o trabalho de física</h3>
+                            <p><i class="fa-regular fa-calendar"></i> Vencida em 08/06</p>
+                        </div>
+                    </div>
+
+                    <div class="tarefa atrasada">
+                        <input type="checkbox" class="check-tarefa">
+                        <div class="texto-tarefa">
+                            <h3>Fazer um Tcc</h3>
+                            <p><i class="fa-regular fa-calendar"></i> Vencida em 09/06</p>
+                        </div>
+                    </div>
+                    <p class="sem-tarefas">0 Atividades</p>
+                </div>
+
+                <!-- EM ANDAMENTO -->
+                <div class="card">
+
+                    <div class="titulo amarelo">
+                        <i class="fa-solid fa-hourglass-half"></i>
+                        <h2>Tarefas em andamento</h2>
+                    </div>
+
+                    <div class="tarefa andamento">
+                        <input type="checkbox" class="check-tarefa">
+                        <div class="texto-tarefa">
+                            <h3>Preparar apresentação de inglês</h3>
+                            <p><i class="fa-regular fa-calendar"></i> Vence em 11/06</p>
+                        </div>
+                    </div>
+
+                    <div class="tarefa andamento">
+                        <input type="checkbox" class="check-tarefa">
+                        <div class="texto-tarefa">
+                            <h3>Devolver o livro</h3>
+                            <p><i class="fa-regular fa-calendar"></i> Vence em 15/06</p>
+                        </div>
+                    </div>
+                    <p class="sem-tarefas">0 Atividades</p>
+                </div>
+
+                <!-- CONCLUÍDAS -->
+                <div class="card">
+
+                    <div class="titulo verde">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <h2>Tarefas concluídas</h2>
+                    </div>
+
+                    <div class="tarefa concluida">
+                        <div>
+                            <h3>Ir para a academia</h3>
+                        </div>
+                    </div>
+
+                    <div class="tarefa concluida">
+                        <div>
+                            <h3>Organizar o quarto</h3>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- MODAL PERFIL -->
+        <div id="profileModal" class="profile-modal">
+
+            <div class="profile-modal-content">
+
+                <button id="closeProfileModal" class="close-profile-modal">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+                <h2>Editar Perfil</h2>
+
+                <div class="profile-form">
+
+                    <label>Nome</label>
+                    <input type="text" id="profileName" value="Iasmym Sousa">
+
+                    <label>Email</label>
+                    <input type="email" id="profileEmail" value="iasmymsousa@gmail.com">
+
+                    <button id="saveProfile" class="save-profile-btn">
+                        Salvar Alterações
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <script src="script.js"></script>
+
+</body>
+
+</html>

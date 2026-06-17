@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organize+</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <aside class="sidebar">
+
+            <div>
+
+                <div class="logo-area">
+
+                    <div class="logo">
+                        Organize+
+                    </div>
+                    <button id="toggleSidebar" class="menu-icon">
+                        ☰
+                    </button>
+
+                </div>
+
+                <nav>
+
+                    <a href="#" class="active">
+                        <span class="icon">🏠</span>
+                        <span class="text">Início</span>
+                    </a>
+
+                    <a href="file:///C:/Users/teste/OneDrive/Desktop/site%20original/calendario/calendario.html">
+                        <span class="icon">📅</span>
+                        <span class="text">Calendário</span>
+                    </a>
+
+                    <a href="file:///C:/Users/teste/OneDrive/Desktop/site%20original/minhas_original/tarefas.html">
+                        <span class="icon">📋</span>
+                        <span class="text">Minhas tarefas</span>
+                    </a>
+
+                </nav>
+
+            </div>
+
+            <a href="file:///C:/Users/teste/OneDrive/Desktop/site%20original/chat%20original/chat.html"
+                class="help-box">
+                ❓ Precisando de ajuda?
+            </a>
+        </aside>
+
+        <main class="content">
+
+            <header class="topbar">
+
+                <div></div>
+
+                <div class="top-icons">
+
+                    <button id="themeToggle" class="theme-btn">
+                        <i class="fa-regular fa-sun"></i>
+                    </button>
+
+                    <button id="notificationBtn" class="notification-btn">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </button>
+
+                    <div class="profile-container">
+
+                        <button id="profileBtn" class="profile-btn">
+                            <i class="fa-regular fa-user"></i>
+                            <i class="fa-solid fa-angle-down"></i>
+                        </button>
+
+                        <div id="profileMenu" class="profile-menu">
+
+                            <div class="profile-header">
+
+                                <div class="profile-avatar">
+                                    <i class="fa-regular fa-user"></i>
+                                </div>
+
+                                <div class="profile-info">
+                                    <strong>Iasmym Sousa</strong>
+                                    <small>iasmymsousa@gmail.com</small>
+                                </div>
+
+                                <button class="close-profile" id="closeProfile">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                            </div>
+
+                            <a href="#" class="profile-item" id="openProfileModal">
+                                <i class="fa-regular fa-user"></i>
+                                Perfil
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+            <section class="banner">
+
+                <div class="banner-text">
+
+                    <h1>
+                        Bem-vindo ao
+                        <span>Organize+</span>!
+                    </h1>
+
+                    <p>
+                        Hoje é um dia para conquistar suas metas
+                    </p>
+
+                </div>
+
+                <img src="image-removebg-preview.png" alt="Banner">
+
+            </section>
+
+            <section class="cards">
+
+                <!-- TAREFAS -->
+                <!-- TAREFAS -->
+<div class="card">
+
+    <div class="card-header">
+
+        <h2>Tarefas de hoje</h2>
+
+        <button id="openModal" class="arrow-btn">
+            ▼
+        </button>
+
+    </div>
+
+    <div id="tarefasHoje"></div>
+
+</div>
+
+                <!-- EVENTOS -->
+                <div class="card">
+
+                    <h2>Próximos eventos</h2>
+
+                    <div class="event-day">
+                        Amanhã
+                    </div>
+
+                    <ul class="event-list">
+                        <li>Aula de reforço</li>
+                        <li>Academia</li>
+                        <li>Trabalho de história</li>
+                        <li>Projeto da feira de ciências</li>
+                    </ul>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- MODAL -->
+    <div class="modal" id="modal">
+
+        <div class="modal-content">
+
+            <button class="close-btn" id="closeModal">
+                ✕
+            </button>
+
+            <h2>Tarefas de hoje</h2>
+
+            <div class="modal-tasks">
+
+            </div>
+
+        </div>
+
+    </div>
+    <div id="notificationPanel" class="notification-panel">
+
+        <div class="notification-header">
+
+            <h2>Notificações</h2>
+
+            <button id="closeNotifications">
+                ✕
+            </button>
+
+        </div>
+
+        <div class="notification-card">
+
+            <div class="notification-icon red">
+                !
+            </div>
+
+            <div class="notification-content">
+
+                <h4>
+                    Entrega do trabalho de gestão de startups é hoje
+                </h4>
+
+            </div>
+
+            <span class="notification-time">
+                há 10 min
+            </span>
+
+        </div>
+
+        <div class="notification-card">
+
+            <div class="notification-icon green">
+                🕒
+            </div>
+
+            <div class="notification-content">
+
+                <h4>
+                    Prova de matemática é amanhã
+                </h4>
+
+            </div>
+
+            <span class="notification-time">
+                há 1 hora
+            </span>
+
+        </div>
+
+        <div class="notification-card">
+
+            <div class="notification-icon blue">
+                📅
+            </div>
+
+            <div class="notification-content">
+
+                <h4>
+                    Entrega do relatório do curso é em 3 dias
+                </h4>
+
+            </div>
+
+            <span class="notification-time">
+                há 1 dia
+            </span>
+
+        </div>
+
+    </div>
+    <!-- MODAL PERFIL -->
+    <div class="profile-modal" id="profileModal">
+
+        <div class="profile-modal-content">
+
+            <button class="close-btn" id="closeProfileModal">
+                ✕
+            </button>
+
+            <div class="profile-photo-area">
+
+                <div class="profile-photo">
+                    <i class="fa-regular fa-user"></i>
+                </div>
+
+
+            </div>
+
+            <div class="profile-form">
+
+                <label>Nome</label>
+                <input type="text" value="Iasmym Sousa">
+
+                <label>Email</label>
+                <input type="email" value="iasmymsousa@gmail.com">
+
+                <button id="saveProfile" class="save-profile-btn">
+                    Salvar Alterações
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

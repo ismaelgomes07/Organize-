@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Organize+</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="boas-vindas">
+            <h1>
+                Bem Vindo ao <br>
+                <span>Organize+</span>
+            </h1>
+        </div>
+
+        <div class="login">
+
+            <h2>LOGIN</h2>
+
+            <div class="campo">
+
+                <div class="input-box">
+    
+
+                    <input type="email" id="email" placeholder="E-MAIL">
+
+                
+                    <div class="icone">
+                        <img src="certo.png" alt="verificar" width="50" height="50">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="campo">
+
+                <div class="senha-box">
+
+                    <div class="input-box">
+                        <input type="password" id="senha1" placeholder="SENHA">
+                        <div class="icone">
+                            <img src="certo.png" alt="verificar" width="50" height="50">
+                        </div>
+                    </div>
+
+                    <img src="olho (1).png" id="olho" class="olho" alt="Mostrar senha" onclick="mostrarSenha()">
+
+                </div>
+
+                <p id="mensagem"></p>
+
+            </div>
+
+            <button onclick="entrar()">ENTRAR</button>
+
+            <div class="links">
+                <a href="file:///C:/Users/teste/OneDrive/Desktop/site%20original/criar%20conta/criar.html">criar
+                    conta</a>
+                <a href="file:///C:/Users/teste/OneDrive/Desktop/site%20original/recuperar%20senha/recuperar.html">esqueceu a
+                    senha?</a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

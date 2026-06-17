@@ -1,0 +1,30 @@
+.painel-sobre{
+    position: fixed;
+    top: 120px;          /* altura do cabeçalho */
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 25px;
+    display: none;
+    justify-content: space-around;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    z-index: 9999;
+}
+
+.painel-sobre.ativo{
+    display: flex;
+}
+
+.card{
+    width: 30%;
+}
+
+.card h2{
+    margin-bottom: 15px;
+}
+
+.card p{
+    text-align: justify;
+    line-height: 1.5;
+}
+
